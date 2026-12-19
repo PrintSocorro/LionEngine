@@ -1,0 +1,6 @@
+*.json text eol=lf
+*.txt text eol=lf
+*.tsv text eol=lf
+qwen3_*.tsv text eol=lf
+qwen3_reference.json text eol=lf
+qwen3_sha256sums.txt text eol=lf

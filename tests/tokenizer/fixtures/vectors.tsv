@@ -1,0 +1,18 @@
+# name	input_hex	expected_ids
+empty	-	-
+single_a	61	97
+no_merge_ac	6163	97,99
+overlap_aaa	616161	256,97
+overlap_aaaa	61616161	268
+overlap_aaaaa	6161616161	268,97
+repeated_pair_abab	61626162	258
+rank_priority_ababc	6162616263	258,99
+second_round_abc	616263	259
+space_a	2061	260
+space_ab	206162	261
+space_abab	2061626162	262
+utf8_composed_e_accent	c3a9	263
+utf8_decomposed_e_accent	65cc81	101,204,129
+utf8_emoji	f09f9982	266
+two_newlines	0a0a	267
+nul_around_a	006100	0,97,0

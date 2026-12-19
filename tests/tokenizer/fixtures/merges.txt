@@ -1,0 +1,14 @@
+#version: 0.2
+a a
+a b
+ab ab
+ab c
+Ġ a
+Ġ ab
+Ġ abab
+Ã ©
+ð Ł
+Ļ Ĥ
+ðŁ ĻĤ
+Ċ Ċ
+aa aa
